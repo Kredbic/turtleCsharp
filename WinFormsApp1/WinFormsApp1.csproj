@@ -12,8 +12,4 @@
       <PackageReference Include="Nakov.TurtleGraphics" Version="2.0.2.1" />
     </ItemGroup>
 
-    <ItemGroup>
-      <Folder Include="Graphics\Objects\Own\" />
-    </ItemGroup>
-
 </Project>
