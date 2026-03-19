@@ -1,0 +1,17 @@
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.exe
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.deps.json
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.runtimeconfig.json
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\bin\Debug\net9.0-windows\Nakov.TurtleGraphics.dll
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.AssemblyReference.cache
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinForms.E4050A35.Up2Date
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.dll
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\refint\WinFormsApp1.dll
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.pdb
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\Users\tomas.urban\RiderProjects\WinFormsApp1\WinFormsApp1\obj\Debug\net9.0-windows\ref\WinFormsApp1.dll

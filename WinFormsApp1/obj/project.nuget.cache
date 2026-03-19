@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "RkxM2pRF8DE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tomas.urban\\RiderProjects\\WinFormsApp1\\WinFormsApp1\\WinFormsApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tomas.urban\\.nuget\\packages\\nakov.turtlegraphics\\2.0.2.1\\nakov.turtlegraphics.2.0.2.1.nupkg.sha512"
+  ],
+  "logs": []
+}
